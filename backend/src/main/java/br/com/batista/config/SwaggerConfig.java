@@ -13,14 +13,14 @@ public class SwaggerConfig {
 		final String securitySchemeName = "bearerAuth";
 
 		return new OpenAPI()
-				.info(new Info().title("Vehicle Management API")
+				.info(new Info().title("Vehicle Management")
 						.description("API for managing vehicles, brands, and models in a dealership system")
 						.version("1.0.0")
 						.license(new License().name("Apache 2.0")
 								.url("https://www.apache.org/licenses/LICENSE-2.0.html")))
 				.externalDocs(new ExternalDocumentation()
-						.description("Vehicle Management API Documentation")
-						.url("https://github.com/gustavobf/vehicle-management-api"))
+						.description("Vehicle Management Documentation")
+						.url("https://github.com/gustavobf/vehicle-management"))
 				.components(new Components()
 						.addSecuritySchemes(securitySchemeName,
 								new SecurityScheme()

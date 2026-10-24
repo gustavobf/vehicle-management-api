@@ -1,7 +1,7 @@
 
-# Vehicle Management API Frontend
+# Vehicle Management Frontend
 
-Start the backend from the `vehicle-management-api` folder with the `dev` profile (H2):
+Start the backend from the `backend` folder with the `dev` profile (H2):
 
 ```powershell
 $env:APP_PROFILE = 'dev'
@@ -19,7 +19,7 @@ The API URL defaults to `http://localhost:8080`. Override it with `VITE_API_URL`
 
 Checks: `npm run lint` and `npm run build`.
 
-This React, Vite, and Material UI app provides a dashboard for the Vehicle Management API.
+This React, Vite, and Material UI app provides a dashboard for Vehicle Management.
 
 Currently, two official plugins are available:
 

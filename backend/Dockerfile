@@ -10,7 +10,7 @@ FROM eclipse-temurin:23-jdk-alpine
 
 WORKDIR /app
 
-COPY --from=build /build/target/vehicle-management-api-1.0.0.jar /app/app.jar
+COPY --from=build /build/target/vehicle-management-1.0.0.jar /app/app.jar
 
 EXPOSE 8080
 

@@ -13,9 +13,9 @@
 		<java.version>23</java.version>
 	</properties>
 	<groupId>br.com.batista</groupId>
-	<artifactId>vehicle-management-api</artifactId>
+	<artifactId>vehicle-management</artifactId>
 	<version>1.0.0</version>
-	<name>vehicle_management_app</name>
+	<name>vehicle-management</name>
 
 	<dependencies>
 		<dependency>

@@ -603,7 +603,7 @@ function App() {
             </>
           )}
         </div>
-        <footer className="main-footer"><span>VEHICLE MANAGEMENT API</span></footer>
+        <footer className="main-footer"><span>VEHICLE MANAGEMENT</span></footer>
       </main>
 
       <Dialog open={Boolean(dialog)} onClose={() => setDialog(null)} fullWidth maxWidth="sm">
