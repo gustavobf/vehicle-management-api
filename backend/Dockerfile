@@ -1,9 +1,17 @@
+FROM maven:3.9.9-eclipse-temurin-23 AS build
+
+WORKDIR /build
+
+COPY pom.xml ./
+COPY src ./src
+RUN mvn -B -DskipTests package
+
 FROM eclipse-temurin:23-jdk-alpine
 
 WORKDIR /app
 
-COPY target/vehicle-management-api-1.0.0.jar /app/vehicle-management-api-1.0.0.jar
+COPY --from=build /build/target/vehicle-management-api-1.0.0.jar /app/app.jar
 
 EXPOSE 8080
 
-ENTRYPOINT ["java", "-jar", "/app/vehicle-management-api-1.0.0.jar"]
+ENTRYPOINT ["java", "-jar", "/app/app.jar"]
